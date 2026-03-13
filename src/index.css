@@ -1,0 +1,31 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #0D0D0D;
+  color: #F0EBE0;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: Georgia, 'Times New Roman', serif;
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
